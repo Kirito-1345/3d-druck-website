@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>3D-Modelle und 3D-Druck nach deiner Idee</title>
-  <meta name="description" content="Wir modellieren und drucken dein Einzelstück in 3D. Eine Skizze, ein Foto oder eine Datei genügt.">
+  <title>Stamba: 3D-Modelle und 3D-Druck nach deiner Idee</title>
+  <meta name="description" content="Stamba modelliert und druckt dein Einzelstück in 3D. Eine Skizze, ein Foto oder eine Datei genügt.">
   <!-- Vor dem echten Start entfernen: hält die unfertige Seite aus Suchmaschinen heraus -->
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#0c0e22">
   <link rel="icon" href="./logo.svg">
-  <script type="module" crossorigin src="./assets/index-oFZwCsqA.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-1wGheA1I.css">
+  <script type="module" crossorigin src="./assets/index-Dqb2CKAK.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D-GliP7-.css">
 </head>
 <body>
   <a class="skip" href="#anfrage">Zur Anfrage springen</a>
@@ -18,6 +18,7 @@
   <main>
     <section id="start" class="film">
       <div class="buehne">
+        <canvas class="bett" aria-hidden="true"></canvas>
         <div class="papier"><span class="geist">Druckkopf</span></div>
         <h1 class="hinten" data-szene="start"><span class="auftakt">Deine Idee,</span> <span class="monument">gedruckt</span></h1>
         <p class="hinten" data-szene="druck" aria-hidden="true"><span class="technik">von <i></i> Schichten</span><b class="monument">0</b></p>
@@ -27,13 +28,13 @@
         <header class="kopf">
           <a class="marke" href="#start">
             <svg viewBox="642 361 306 342" aria-hidden="true"><path fill="currentColor" stroke="currentColor" stroke-width="32" stroke-linejoin="round" d="M795 379.5 932 458.6V605.4L795 684.5 658 605.4V458.6Z"/><path class="s" d="M793 406 905 470 877 486 792 437 707 486V511L795 562 909 497V595L797 659 680 592V560L797 628 878 581V548L795 596 680 530V471Z"/></svg>
-            <span>[Firmenname]</span>
+            <span>Stamba</span>
           </a>
           <nav aria-label="Hauptmenü">
-            <a class="pille plus" href="#leistungen">Leistungen</a>
-            <a class="pille plus" href="#ablauf">Ablauf</a>
-            <a class="pille plus" href="#material">Material</a>
-            <a class="pille plus" href="#fragen">Fragen</a>
+            <a class="pille lagen" href="#leistungen">Leistungen</a>
+            <a class="pille lagen" href="#ablauf">Ablauf</a>
+            <a class="pille lagen" href="#material">Material</a>
+            <a class="pille lagen" href="#fragen">Fragen</a>
             <a class="pille punkt" href="#anfrage">Projekt anfragen</a>
           </nav>
         </header>
@@ -41,7 +42,6 @@
         <div class="szene" data-szene="start">
           <p>Ersatzteil, Geschenk oder eigener Entwurf: Wir modellieren und drucken dein Einzelstück in 3D.</p>
           <a class="knopf" href="#anfrage">Projekt anfragen</a>
-          <a class="bewegt" href="#start">Animation zeigen</a>
         </div>
 
         <div class="szene" data-szene="zerlegt">
@@ -50,12 +50,12 @@
         </div>
 
         <div class="szene plan" data-szene="plan">
-          <h2>Das passiert im Druckkopf</h2>
+          <h2>Aufbau und Funktion</h2>
           <ul>
-            <li data-anker="luefter"><h3 class="tag">Lüfter</h3><p>Hält den Faden oben kühl, damit er erst unten schmilzt.</p></li>
-            <li data-anker="zahnrad"><h3 class="tag">Zahnräder</h3><p>Schieben den Faden gleichmäßig nach unten.</p></li>
-            <li data-anker="faden"><h3 class="tag">Kunststofffaden</h3><p>Daraus entsteht dein Teil. Es gibt ihn in vielen Farben.</p></li>
-            <li data-anker="duese"><h3 class="tag">Heiße Düse</h3><p>Schmilzt den Faden und legt ihn in dünnen Bahnen ab.</p></li>
+            <li data-anker="luefter"><h3 class="tag">Hotend-Lüfter</h3><p>Kühlt den oberen Bereich, damit das Filament erst kurz vor der Düse schmilzt.</p></li>
+            <li data-anker="zahnrad"><h3 class="tag">Extruder</h3><p>Fördert das Filament gleichmäßig und exakt dosiert zur Düse.</p></li>
+            <li data-anker="faden"><h3 class="tag">Filament</h3><p>Das Druckmaterial. Wir arbeiten mit PLA, PETG, ASA und TPU.</p></li>
+            <li data-anker="duese"><h3 class="tag">Düse</h3><p>Trägt das geschmolzene Filament Schicht für Schicht auf.</p></li>
           </ul>
         </div>
 
@@ -152,7 +152,7 @@
     </section>
   </main>
   <footer>
-    <span>[Firmenname]</span>
+    <span>Stamba</span>
     <span>[Platzhalter: Impressum]</span>
     <span>[Platzhalter: Datenschutz]</span>
   </footer>
