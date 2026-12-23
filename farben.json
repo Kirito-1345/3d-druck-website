@@ -1,0 +1,28 @@
+{
+  "PLA": [
+    { "name": "Weiß", "farbe": "#f2f2ee", "ausverkauft": "nein" },
+    { "name": "Grau", "farbe": "#8c9097", "ausverkauft": "nein" },
+    { "name": "Schwarz", "farbe": "#17181c", "ausverkauft": "nein" },
+    { "name": "Lila", "farbe": "#7780e7", "ausverkauft": "nein" },
+    { "name": "Blau", "farbe": "#1f5fd0", "ausverkauft": "nein" },
+    { "name": "Grün", "farbe": "#2f9e57", "ausverkauft": "nein" },
+    { "name": "Gelb", "farbe": "#f4c92b", "ausverkauft": "nein" },
+    { "name": "Orange", "farbe": "#f07a26", "ausverkauft": "nein" },
+    { "name": "Rot", "farbe": "#d0312d", "ausverkauft": "ja" }
+  ],
+  "PETG": [
+    { "name": "Weiß", "farbe": "#f2f2ee", "ausverkauft": "nein" },
+    { "name": "Grau", "farbe": "#8c9097", "ausverkauft": "ja" },
+    { "name": "Schwarz", "farbe": "#17181c", "ausverkauft": "nein" },
+    { "name": "Blau", "farbe": "#1f5fd0", "ausverkauft": "nein" }
+  ],
+  "ASA": [
+    { "name": "Weiß", "farbe": "#f2f2ee", "ausverkauft": "nein" },
+    { "name": "Grau", "farbe": "#8c9097", "ausverkauft": "nein" },
+    { "name": "Schwarz", "farbe": "#17181c", "ausverkauft": "nein" }
+  ],
+  "TPU": [
+    { "name": "Weiß", "farbe": "#f2f2ee", "ausverkauft": "nein" },
+    { "name": "Schwarz", "farbe": "#17181c", "ausverkauft": "nein" }
+  ]
+}
